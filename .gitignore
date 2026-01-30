@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (nuScenes + caches)
+nuScenes/
+labels/
+splits/
+
+# Outputs / artifacts (keep lightweight reports only)
+artifacts/
+results/
+
+!results/*.json
+!results/runs/**/README_run.md
+!reports/**/*.md
+
+# Pytest cache
+.pytest_cache/
